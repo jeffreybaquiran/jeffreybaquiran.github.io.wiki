@@ -28,14 +28,14 @@ MakeWinPEMedia /ISO C:\winpe_amd64 c:\winpe_amd64\winpe.iso
 
 ## Apply Image
 1. Format the HDD <br>
-2. Download the diskpart script [BIOS](https://raw.githubusercontent.com/jeffreybaquiran/jeffreybaquiran.github.io/master/Windows10/CreatePartitions-BIOS.txt)
+2. Download the diskpart script<br> [BIOS](https://raw.githubusercontent.com/jeffreybaquiran/jeffreybaquiran.github.io/master/Windows10/CreatePartitions-BIOS.txt)
 [UEFI](https://raw.githubusercontent.com/jeffreybaquiran/jeffreybaquiran.github.io/master/Windows10/CreatePartitions-UEFI.txt)
 <br>
 diskPart /s F:\CreatePartitions-BIOS.txt <br>
-diskpart /s D:\CreatePartitions-UEFI.txt <br><br>
+diskpart /s D:\CreatePartitions-UEFI.txt <br>
 
 2. Set the power scheme to High performance <br>
-`powercfg /s 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c` <br><br>
+`powercfg /s 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c` <br>
 3. Apply the image <br>
 
 dism /Apply-Image /ImageFile:D:\jef.wim /Index:1 /ApplyDir:W:\ <br>
