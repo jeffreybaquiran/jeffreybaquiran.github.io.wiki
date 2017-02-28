@@ -5,13 +5,13 @@ https://developer.microsoft.com/en-us/windows/hardware/windows-assessment-deploy
 
 ## Create USB
 ` diskpart` <br>
-   `list disk`
-   `select disk <disk number>`
-   `clean`
-   `create partition primary`
-   `format quick fs=fat32 label="Windows PE"`
-   `assign letter="F"`
-   `exit`
+   `list disk` <br>
+   `select disk <disk number>` <br>
+   `clean` <br>
+   `create partition primary` <br>
+   `format quick fs=fat32 label="Windows PE"` <br>
+   `assign letter="F"` <br>
+   `exit` <br>
 
 ## Create DISM USB
 MakeWinPEMedia /UFD C:\WinPE_amd64 F:
