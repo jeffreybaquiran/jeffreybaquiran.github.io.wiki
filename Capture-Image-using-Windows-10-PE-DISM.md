@@ -4,14 +4,14 @@
 https://developer.microsoft.com/en-us/windows/hardware/windows-assessment-deployment-kit#winADK
 
 # Create USB
-diskpart
-  list disk
-  select disk <disk number>
-  clean
-  create partition primary
-  format quick fs=fat32 label="Windows PE"
-  assign letter="F"
-  exit
+> diskpart
+>   list disk
+>   select disk <disk number>
+>   clean
+>   create partition primary
+>   format quick fs=fat32 label="Windows PE"
+>   assign letter="F"
+>   exit
 
 # Create DISM USB
 MakeWinPEMedia /UFD C:\WinPE_amd64 F:
