@@ -47,4 +47,8 @@ Copy the Windows Recovery Environment (RE) tools into the recovery tools partiti
 `md R:\Recovery\WindowsRE`<br>
 `copy C:\Windows\System32\Recovery\winre.wim R:\Recovery\WindowsRE\winre.wim`
 
+Register the location of the WindowsRE tools by using REAgentC
+`W:\Windows\System32\reagentc /setreimage /path R:\Recovery\WindowsRE /target W:\Windows`
 
+For BIOS computers only
+`bcdboot C:\Windows`
