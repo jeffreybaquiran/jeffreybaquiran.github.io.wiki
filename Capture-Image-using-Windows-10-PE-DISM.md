@@ -5,7 +5,7 @@ https://developer.microsoft.com/en-us/windows/hardware/windows-assessment-deploy
 
 ## Create USB
 ` diskpart` <br>
-   `list disk` <br><br><br>
+   `list disk` <- Get disk number <br><br><br>
    `select disk <disk number>` <br>
    `clean` <br>
    `create partition primary` <br>
