@@ -33,16 +33,16 @@ DiskPart /s F:\CreatePartitions-BIOS.txt <br>
 
 UEFI - [download](https://raw.githubusercontent.com/jeffreybaquiran/jeffreybaquiran.github.io/master/Windows10/CreatePartitions-UEFI.txt) <br>
 diskpart /s D:\CreatePartitions-UEFI.txt <br>
-2. Set the power scheme to High performance
-`powercfg /s 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c`
-3. Apply the image
+2. Set the power scheme to High performance <br>
+`powercfg /s 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c` <br>
+3. Apply the image <br>
 
-dism /Apply-Image /ImageFile:D:\jef.wim /Index:1 /ApplyDir:W:\
+dism /Apply-Image /ImageFile:D:\jef.wim /Index:1 /ApplyDir:W:\ <br>
 
-Configure the system partition by using the BCDBoot tool.
-`W:\Windows\System32\bcdboot W:\Windows /s S:`
+Configure the system partition by using the BCDBoot tool. <br>
+`W:\Windows\System32\bcdboot W:\Windows /s S:` <br>
 
-Copy the Windows Recovery Environment (RE) tools into the recovery tools partition.
+Copy the Windows Recovery Environment (RE) tools into the recovery tools partition. <br>
 `md R:\Recovery\WindowsRE`<br>
 `copy C:\Windows\System32\Recovery\winre.wim R:\Recovery\WindowsRE\winre.wim`
 
