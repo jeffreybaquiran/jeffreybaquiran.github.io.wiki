@@ -4,7 +4,7 @@
 https://developer.microsoft.com/en-us/windows/hardware/windows-assessment-deployment-kit#winADK
 
 ## Create USB
-` diskpart`
+` diskpart` <br>
    `list disk`
    `select disk <disk number>`
    `clean`
